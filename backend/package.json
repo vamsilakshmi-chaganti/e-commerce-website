@@ -1,0 +1,27 @@
+{
+  "name": "shop-vanguard-backend",
+  "version": "0.1.0",
+  "description": "Simple Express + MongoDB backend for the shop-vanguard frontend",
+  "main": "server.js",
+  "scripts": {
+    "validate-env": "node -e \"require('./server.js');console.log('env-validated')\"",
+    "start": "npm run validate-env && node server.js",
+    "dev": "npm run validate-env && nodemon server.js",
+    "gen-key": "node scripts/generate-api-key.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.7.0",
+    "helmet": "^7.0.0",
+    "joi": "^17.9.2",
+    "mongoose": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
